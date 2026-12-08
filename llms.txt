@@ -1,0 +1,9 @@
+# /Basit Waheed Advocate House/
+
+Canonical Origin: https://haseeb-demo.github.io/basit-waheed-advocate-house
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/basit-waheed-advocate-house/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/basit-waheed-advocate-house/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/basit-waheed-advocate-house/robots.txt): Crawler rules and permissions.
